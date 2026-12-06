@@ -1,0 +1,8 @@
+*.mod
+*.mod.*
+*.o
+*.ko
+*.order
+*.symvers
+*.cmd
+*.*goutput*
