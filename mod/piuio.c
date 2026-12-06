@@ -744,7 +744,7 @@ static struct usb_device_id piuio_id_table[] = {
 	/* Python WDM2 Encoder used for PIUIO boards */
 	{ USB_DEVICE(USB_VENDOR_ID_ANCHOR, USB_PRODUCT_ID_PYTHON2) },
 	/* Special USB ID for button board devices */
-	{ USB_DEVICE(USB_VENDOR_ID_BTNBOARD, USB_PRODUCT_ID_BTNBOARD) },
+	//{ USB_DEVICE(USB_VENDOR_ID_BTNBOARD, USB_PRODUCT_ID_BTNBOARD) },
 	{},
 };
 
