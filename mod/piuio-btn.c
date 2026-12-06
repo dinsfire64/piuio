@@ -411,7 +411,7 @@ static void piuio_input_init(struct piuio *piu, struct device *parent)
 	int i;
 
 	/* Fill in basic fields */
-	idev->name = "PIUIO input";
+	idev->name = "PIUIO btn";
 	idev->phys = piu->phys;
 	usb_to_input_id(piu->udev, &idev->id);
 	idev->dev.parent = parent;
@@ -652,7 +652,7 @@ static void piuio_disconnect(struct usb_interface *intf)
  */
 static struct usb_device_id piuio_id_table[] = {
 	/* Python WDM2 Encoder used for PIUIO boards */
-	{ USB_DEVICE(USB_VENDOR_ID_ANCHOR, USB_PRODUCT_ID_PYTHON2) },
+	//{ USB_DEVICE(USB_VENDOR_ID_ANCHOR, USB_PRODUCT_ID_PYTHON2) },
 	/* Special USB ID for button board devices */
 	{ USB_DEVICE(USB_VENDOR_ID_BTNBOARD, USB_PRODUCT_ID_BTNBOARD) },
 	{},
@@ -661,7 +661,7 @@ static struct usb_device_id piuio_id_table[] = {
 MODULE_DEVICE_TABLE(usb, piuio_id_table);
 
 static struct usb_driver piuio_driver = {
-	.name =		"piuio",
+	.name =		"piuio-btn",
 	.probe =	piuio_probe,
 	.disconnect =	piuio_disconnect,
 	.id_table =	piuio_id_table,

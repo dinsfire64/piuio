@@ -1,7 +1,7 @@
 ifneq ($(PATCHLEVEL),)
 
 # Kbuild configuration
-obj-m := piuio.o
+obj-m := piuio-btn.o
 
 else
 
